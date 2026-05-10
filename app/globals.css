@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-herflix-primary: #FFF7FA;
+  --color-herflix-secondary: #FFE4EC;
+  --color-herflix-pink: #FF8FB1;
+  --color-herflix-rose: #E75480;
+  --color-herflix-dark: #1F1F1F;
+  --color-herflix-gray: #777777;
+  --font-clash: 'Clash Display', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-herflix-primary);
+    color: var(--color-herflix-dark);
+    font-family: var(--font-inter), sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 32px rgba(255, 143, 177, 0.15);
+}
